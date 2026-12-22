@@ -4,11 +4,12 @@
 [![Lean 4.35.0](https://img.shields.io/badge/Lean-4.35.0%20%28Zero%20sorry%29-blue.svg)](lean/lean-toolchain)
 [![Verifier](https://img.shields.io/badge/verifier-Python%203.11%2B%20stdlib%20zero--float-brightgreen.svg)](verify_all.py)
 [![Manifest](https://img.shields.io/badge/manifest-18%20SHA--256%20files-007ec6.svg)](manifest.json)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25538915-007ec6.svg)](https://doi.org/10.5281/zenodo.25538915)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Author:** Younes Mouhib (Independent Researcher · `ysmouhib@gmail.com`)  
 **Formalized Preprint:** Jaehoon Kim & Hong Liu, *"Reading books with weights improves Ramsey upper bounds"*, [`arXiv:2612.22375`](https://arxiv.org/abs/2612.22375) (Dec 14, 2026)  
-**Companion Extension Repo:** [`ysmouhib/multicolor-overlap-ramsey-bounds`](https://github.com/ysmouhib/multicolor-overlap-ramsey-bounds) (Simultaneous multicolor overlaps pushing $R_3(k) \le 23.0204^k$, $R_4(k) \le 236.3960^k$, $R_5(k) \le 3088.1200^k < 3125^k$)
+**Companion Extension Repo:** [`ysmouhib/multicolor-overlap-ramsey-bounds`](https://github.com/ysmouhib/multicolor-overlap-ramsey-bounds) ([`10.5281/zenodo.25538926`](https://doi.org/10.5281/zenodo.25538926); simultaneous multicolor overlaps pushing $R_3(k) \le 23.0204^k$, $R_4(k) \le 236.3960^k$, $R_5(k) \le 3088.1200^k < 3125^k$)
 
 Self-contained, **pure-kernel (`Init`-only) Lean `4.35.0`** formalization of every theorem, corollary, lemma, and claim in Kim & Liu (`arXiv:2612.22375`), together with end-to-end kernel proofs of the unproved Section 8 retained-set weighted blue descent ($R(k,k) \le 3.499^k$), sharpened multicolor Theorem 1.2 chains ($R_3(k) \le 24.13^k$, $R_4(k) \le 248.50^k$), and formal theorems addressing all three Section 8 theoretical questions (`SharpnessAndBarriers.lean`).
 
@@ -89,4 +90,4 @@ See [`docs/BLUEPRINT.md`](docs/BLUEPRINT.md) for the complete dependency graph a
 ## Literature Attribution & License
 
 - **Formalized Source Paper:** Jaehoon Kim and Hong Liu, *"Reading books with weights improves Ramsey upper bounds"*, [`arXiv:2612.22375`](https://arxiv.org/abs/2612.22375) (Dec 2026).
-- **License & Citation:** Released under the [MIT License](LICENSE). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
+- **License & Citation:** Released under the [MIT License](LICENSE). Zenodo Concept DOI: [`10.5281/zenodo.25538915`](https://doi.org/10.5281/zenodo.25538915) (`v1.0.0` DOI: [`10.5281/zenodo.25538916`](https://doi.org/10.5281/zenodo.25538916)). Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff) and [`.zenodo.json`](.zenodo.json).
