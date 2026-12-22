@@ -1,0 +1,30 @@
+{
+  "title": "kim-liu-ramsey-lean4: Complete Pure-Kernel Lean 4 Formalization and Section 8 Extensions of Kim & Liu (arXiv:2612.22375) (v1.0.0)",
+  "upload_type": "software",
+  "description": "<p>Self-contained, <code>Init</code>-only Lean 4.35.0 formalization (9 modules, 22,443 lines, 425 source theorems, 1,119 kernel <code>.thmInfo</code> declarations audited via <code>Lean.collectAxioms</code> with zero Mathlib, zero <code>sorry</code>, zero <code>native_decide</code>, and zero custom axioms) of Jaehoon Kim and Hong Liu's weighted-book Ramsey upper-bound paper (<code>arXiv:2612.22375</code>), paired with an AST-audited zero-float Python standard-library verifier (<code>verify_all.py</code>) checking verbatim parity across all 50 <code>KappaCert</code> rational witnesses and 60 tamper-rejection tests.</p><ul><li><strong>Baseline Paper Theorems (End-to-End <code>SimpleGraph</code> &amp; <code>EdgeColoring</code>):</strong> Corollary 4.5 (<code>R(k,k) &le; 3.628^k</code>), Lemma 4.7 (<code>(2/7, 3/4)</code> admissible), Theorem 1.1 (<code>R(k,k) &le; 3.546^k</code>), and Theorem 1.2 (<code>R_3(k) &le; 24.24^k</code>, <code>R_4(k) &le; 249.23^k</code>), including constructive balanced cuts (Lemma 4.2), finite-step quantitative Sinkhorn ascent (Claim 5.2), and Claim 5.1 pivot dichotomy over <code>Rat</code>.</li><li><strong>Section 8 Retained-Set Blue Descent &amp; Sharpened Multicolor Bounds:</strong> End-to-end pure-kernel Lean 4 proofs of <code>R(k,k) &le; 3.499^k</code> (via 19 <code>K_st=25</code> discrete <code>ConeSchedule</code> cones and second-moment cut <code>retained_set_cut_exists</code>), <code>R_3(k) &le; 24.13^k</code>, and <code>R_4(k) &le; 248.50^k</code>.</li><li><strong>Section 8 Structural Theorems (<code>SharpnessAndBarriers.lean</code>):</strong> Complete negative worst-case resolution of Claim 5.1 row re-optimization via explicit biregular <code>circulantTwoBlockGraph</code> realizations; two-level affirmative Lu–Wang lower barriers (hyperbola <code>(2-&sigma;)(2-&tau;) &ge; 2</code> forcing <code>B_cor43 &gt; 2.80</code> for 0-stage weighted books, and circle <code>&sigma;&sup2;+&tau;&sup2; &le; 1</code> forcing <code>B_cor43 &gt; 2.30</code> for arbitrary <code>K</code>-stage retained-set descents); and for Theorem 6.3, sharp upper asymptotic comparison <code>inf B_r &le; r^r</code> (<code>&forall; r &ge; 2</code>), small-weight <code>&Theta;(&radic;w)</code> loss, and the conditional final-step barrier <code>B_{r-1} &ge; r^{r-1} &rArr; B_r &gt; r^r</code>.</li></ul>",
+  "creators": [
+    {
+      "name": "Mouhib, Younes",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Ramsey theory",
+    "weighted book algorithm",
+    "Lean 4",
+    "formal verification",
+    "Sinkhorn scaling",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2612.22375",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-22"
+}

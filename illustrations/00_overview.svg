@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b111a"/>
+      <stop offset="100%" stop-color="#0f1724"/>
+    </linearGradient>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#162235"/>
+      <stop offset="100%" stop-color="#101927"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: url(#bg); stroke: #22324a; stroke-width: 1.5; }
+    .hdr { fill: url(#hdr); stroke: #24354e; stroke-width: 1; }
+    .card { fill: #121c2b; stroke: #24344d; stroke-width: 1.3; }
+    .kpi { fill: #131f30; stroke: #293c59; stroke-width: 1.2; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #f8fafc; }
+    .subtitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 11.6px; fill: #94a9c4; }
+    .kpi-num { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 15px; font-weight: 700; }
+    .kpi-lbl { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #9fb3cd; }
+    .h2-gold { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #f5b041; }
+    .h2-cyan { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #38bdf8; }
+    .h2-green { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #34d399; }
+    .mono { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; fill: #e2e8f0; }
+    .muted { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Arial, sans-serif; font-size: 10.6px; fill: #8fa5c2; }
+  </style>
+  <rect class="bg" x="1" y="1" width="1118" height="418" rx="14"/>
+  <rect class="hdr" x="18" y="14" width="1084" height="60" rx="10"/>
+  <text x="36" y="39" class="title">Kim &amp; Liu (arXiv:2612.22375) — Pure-Kernel Lean 4.35.0 Formalization &amp; Section 8 Architecture</text>
+  <text x="36" y="59" class="subtitle">End-to-end SimpleGraph / EdgeColoring formalization (Init-only, zero Mathlib) + Section 8 descent, sharpened multicolor bounds &amp; structural barriers</text>
+
+  <rect class="kpi" x="18" y="86" width="262" height="52" rx="8"/>
+  <text x="34" y="108" class="kpi-num" fill="#f5b041">9 Init-Only Modules</text>
+  <text x="34" y="126" class="kpi-lbl">22,443 lines · 425 source theorems</text>
+
+  <rect class="kpi" x="292" y="86" width="262" height="52" rx="8"/>
+  <text x="308" y="108" class="kpi-num" fill="#38bdf8">1,119 .thmInfo Audited</text>
+  <text x="308" y="126" class="kpi-lbl">48 [] · 1,071 standard · 0 forbidden</text>
+
+  <rect class="kpi" x="566" y="86" width="262" height="52" rx="8"/>
+  <text x="582" y="108" class="kpi-num" fill="#34d399">50 KappaCert Witnesses</text>
+  <text x="582" y="126" class="kpi-lbl">by decide in Lean + 60/60 tamper tests</text>
+
+  <rect class="kpi" x="840" y="86" width="262" height="52" rx="8"/>
+  <text x="856" y="108" class="kpi-num" fill="#c084fc">Zero External Deps</text>
+  <text x="856" y="126" class="kpi-lbl">0 sorry · 0 native_decide · 0 Mathlib</text>
+
+  <rect class="card" x="18" y="152" width="352" height="248" rx="10"/>
+  <rect x="18" y="152" width="352" height="4" rx="2" fill="#f5b041"/>
+  <text x="34" y="178" class="h2-gold">1. Baseline Paper (Sections 1–6)</text>
+  <text x="34" y="202" class="mono">• ConvexRat: AM-GM, Holder, Bernoulli</text>
+  <text x="34" y="222" class="mono">• GraphRamsey: SimpleGraph, Cut Lem. 4.2</text>
+  <text x="34" y="242" class="mono">• WeightedPotential: Sinkhorn &amp; Claim 5.1</text>
+  <text x="34" y="262" class="mono">• Cor. 4.5:  R(k, k) &lt;= 3.628^k</text>
+  <text x="34" y="282" class="mono">• Lem. 4.7:  (2/7, 3/4) admissible</text>
+  <text x="34" y="302" class="mono">• Thm. 1.1:  R(k, k) &lt;= 3.546^k</text>
+  <text x="34" y="322" class="mono">• Thm. 1.2:  R_3 &lt;= 24.24^k, R_4 &lt;= 249.23^k</text>
+  <text x="34" y="352" class="muted">All graphs quantified over Fin N with</text>
+  <text x="34" y="370" class="muted">explicit injective Fin k -&gt; Fin N cliques.</text>
+
+  <rect class="card" x="384" y="152" width="352" height="248" rx="10"/>
+  <rect x="384" y="152" width="352" height="4" rx="2" fill="#38bdf8"/>
+  <text x="400" y="178" class="h2-cyan">2. Section 8 Descent &amp; Sharpenings</text>
+  <text x="400" y="202" class="mono">• retained_set_cut_exists (2nd moment)</text>
+  <text x="400" y="222" class="mono">• lemma_4_6_max_deg_admissible</text>
+  <text x="400" y="242" class="mono">• 19 K_st=25 discrete ConeSchedules</text>
+  <text x="400" y="262" class="mono">• Sec. 8:    R(k, k) &lt;= 3.499^k (&lt; 3.5^k)</text>
+  <text x="400" y="282" class="mono">• Sharpened: R_3(k)  &lt;= 24.13^k</text>
+  <text x="400" y="302" class="mono">• Sharpened: R_4(k)  &lt;= 248.50^k</text>
+  <text x="400" y="322" class="mono">• 40 kernel-decided DescentCerts</text>
+  <text x="400" y="352" class="muted">Full SimpleGraph / EdgeColoring theorems</text>
+  <text x="400" y="370" class="muted">proved inside Lean 4.35.0 kernel.</text>
+
+  <rect class="card" x="750" y="152" width="352" height="248" rx="10"/>
+  <rect x="750" y="152" width="352" height="4" rx="2" fill="#34d399"/>
+  <text x="766" y="178" class="h2-green">3. Section 8 Structural Theorems</text>
+  <text x="766" y="202" class="mono">• Claim 5.1 row re-opt: NEGATIVE</text>
+  <text x="766" y="222" class="mono">  (circulantTwoBlockGraph sharpness)</text>
+  <text x="766" y="242" class="mono">• Lu-Wang Level I: (2-s)(2-t) &gt;= 2</text>
+  <text x="766" y="262" class="mono">  (B_pair &gt; 2.914, B_cor43 &gt; 2.80)</text>
+  <text x="766" y="282" class="mono">• Lu-Wang Level II: s^2 + t^2 &lt;= 1</text>
+  <text x="766" y="302" class="mono">  (K-stage descents, B_cor43 &gt; 2.30)</text>
+  <text x="766" y="322" class="mono">• Thm. 6.3: inf B_r &lt;= r^r, sqrt(w) loss</text>
+  <text x="766" y="352" class="muted">Conditional final-step r^r barrier proved;</text>
+  <text x="766" y="370" class="muted">unconditional B_5 &lt; 3125 remains open.</text>
+</svg>

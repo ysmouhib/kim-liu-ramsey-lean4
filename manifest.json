@@ -1,0 +1,98 @@
+{
+  "schema": "kim-liu-ramsey-lean4-manifest-v1",
+  "hash_algorithm": "sha256",
+  "file_count": 18,
+  "total_bytes": 1644446,
+  "files": [
+    {
+      "path": "CERT_KIM_LIU_2026.json",
+      "size_bytes": 159930,
+      "sha256": "9eb577df5ef0dbe3a653a2f4db775eab424242f5e75f66b16be489f159d4f57a"
+    },
+    {
+      "path": "lean/audit_lean_axioms.py",
+      "size_bytes": 7760,
+      "sha256": "5715d0622e36371d3ac4904bc6bb9ffa159de37e013b527700d347ad6bff065e"
+    },
+    {
+      "path": "lean/AXIOMS.txt",
+      "size_bytes": 4394,
+      "sha256": "984157d778668c0eadfa928071ce777594bb95263d86d556c19a929b0878e154"
+    },
+    {
+      "path": "lean/CheckAxioms.lean",
+      "size_bytes": 2949,
+      "sha256": "49aeccfc9b7c84f288ed98423755d12892cdc0349e41653f3cf1e5a546a639a5"
+    },
+    {
+      "path": "lean/KimLiuRamsey.lean",
+      "size_bytes": 315,
+      "sha256": "14d666c00e41377ea9439533a318a92274edd0356b4d3f95cc3c508455920e97"
+    },
+    {
+      "path": "lean/KimLiuRamsey/ConvexRat.lean",
+      "size_bytes": 60990,
+      "sha256": "e30afc4db5460468a90971993ab013ec5922bba594315f56702681d5ca204e5b"
+    },
+    {
+      "path": "lean/KimLiuRamsey/DescentCerts.lean",
+      "size_bytes": 206107,
+      "sha256": "b6fa3e6881518618480a2120b40a46d4deebfb4861fbff553deeba68af7b3ec2"
+    },
+    {
+      "path": "lean/KimLiuRamsey/GraphRamsey.lean",
+      "size_bytes": 73519,
+      "sha256": "42a55f78a964c90db12a7be4f2a900e056607185df91dd2bca64e75cfe8d38d8"
+    },
+    {
+      "path": "lean/KimLiuRamsey/KappaWitness.lean",
+      "size_bytes": 83070,
+      "sha256": "35afcf577a76945e403db5533c6c128795b94df8a7a9de44bfdeba310a301ca1"
+    },
+    {
+      "path": "lean/KimLiuRamsey/MulticolorBounds.lean",
+      "size_bytes": 129256,
+      "sha256": "c4664990fd4c4f383a3bc7b7e056584064fcfe3878073cb19a4d6e39d991b02b"
+    },
+    {
+      "path": "lean/KimLiuRamsey/SharpnessAndBarriers.lean",
+      "size_bytes": 214826,
+      "sha256": "a7992d0765ddedb04922e6992b692c32d48318fb88b050152970e51763e53092"
+    },
+    {
+      "path": "lean/KimLiuRamsey/TwoColorBounds.lean",
+      "size_bytes": 58992,
+      "sha256": "55e9b97bca4282edda3401ec8ad0e21d9f0e32b406f7dfe5ee9b6462cf631608"
+    },
+    {
+      "path": "lean/KimLiuRamsey/WeightedDescent.lean",
+      "size_bytes": 461363,
+      "sha256": "02f5b917a4b5853059253322e263456615cead055211fa5944372c56323734bb"
+    },
+    {
+      "path": "lean/KimLiuRamsey/WeightedPotential.lean",
+      "size_bytes": 147676,
+      "sha256": "27fc231cb732c26e84d55fa5ce72143bd1681c5ab6a7ba37bfef6e78780dc079"
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "size_bytes": 110,
+      "sha256": "6ba56123ff3667668b833900282f01031a699335422468c5b1acbb7311076d93"
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "size_bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    {
+      "path": "verify_all.py",
+      "size_bytes": 209,
+      "sha256": "cc913dea36c679072b0564aa5e039eaf15cde565f67e88a71bd2fa6ccf37da57"
+    },
+    {
+      "path": "verify_all_kim_liu.py",
+      "size_bytes": 32955,
+      "sha256": "ff71b00afb18baacfad98f1055301f944407549574e0eab04a773667d297f507"
+    }
+  ]
+}

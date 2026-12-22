@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: "kim-liu-ramsey-lean4: Complete Pure-Kernel Lean 4 Formalization and Section 8 Extensions of Kim & Liu (arXiv:2612.22375)"
+message: "If you use this Lean 4 formalization, rational certificate verifier, or Section 8 structural theorems, please cite this software and Kim & Liu (2026)."
+type: software
+authors:
+  - family-names: Mouhib
+    given-names: Younes
+    affiliation: "Independent Researcher"
+    email: "ysmouhib@gmail.com"
+repository-code: "https://github.com/ysmouhib/kim-liu-ramsey-lean4"
+url: "https://github.com/ysmouhib/kim-liu-ramsey-lean4"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT
+keywords:
+  - Ramsey theory
+  - weighted book algorithm
+  - Lean 4
+  - formal verification
+  - combinatorics
+  - Sinkhorn scaling
+  - zero-float certificates
+references:
+  - type: article
+    title: "Reading books with weights improves Ramsey upper bounds"
+    authors:
+      - family-names: Kim
+        given-names: Jaehoon
+      - family-names: Liu
+        given-names: Hong
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2612.22375"
+abstract: >-
+  Complete, self-contained, Init-only Lean 4.35.0 formalization (9 modules, 22,443 lines,
+  425 source theorems, 1,119 kernel thmInfo declarations audited via Lean.collectAxioms with
+  zero Mathlib, zero sorry, zero native_decide, and zero custom axioms) of Jaehoon Kim and
+  Hong Liu's weighted-book Ramsey upper bounds (arXiv:2612.22375), including Theorem 1.1
+  (R(k,k) <= 3.546^k), Corollary 4.5 (3.628^k), Lemma 4.7, and Theorem 1.2 (R_3(k) <= 24.24^k,
+  R_4(k) <= 249.23^k), together with end-to-end Lean 4 kernel proofs of the Section 8
+  multi-stage retained-set blue descent (R(k,k) <= 3.499^k), sharpened multicolor chains
+  (R_3(k) <= 24.13^k, R_4(k) <= 248.50^k), negative worst-case Claim 5.1 row re-optimization
+  sharpness, two-level Lu-Wang universal lower barriers, and sharp Theorem 6.3 asymptotic
+  comparisons against r^r. Accompanied by a zero-float Python standard-library verifier
+  checking verbatim parity across all 50 KappaCert witnesses and 60 tamper-rejection tests.
